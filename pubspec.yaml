@@ -1,0 +1,21 @@
+name: simple_paywall
+description: A small subscription paywall for Flutter on top of the official in_app_purchase plugin. No third-party service, no fees beyond the store's.
+version: 0.1.0
+repository: https://github.com/munachix/simple_paywall
+publish_to: none
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  in_app_purchase: ^3.3.1
+  in_app_purchase_android: ^0.5.5
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
